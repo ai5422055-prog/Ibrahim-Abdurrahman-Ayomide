@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with Ayomide. Send a message, ask a question, or discuss a project.">
+    <title>Contact Me | Ayomide</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-white text-gray-900 antialiased">
+
+    
+    <nav class="w-full bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-5">
+
+            <a href="./index.html" class="text-2xl font-bold text-green-700">
+                Ayomide.
+            </a>
+
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-3">
+                <a href="./index.html" class="text-gray-700 hover:text-green-700 transition">Home</a>
+                <a href="./about.html" class="text-gray-700 hover:text-green-700 transition">About</a>
+                <a href="./edu.html" class="text-gray-700 hover:text-green-700 transition">Education</a>
+                <a href="./skills.html" class="text-gray-700 hover:text-green-700 transition">Skills</a>
+                <a href="./projects.html" class="text-gray-700 hover:text-green-700 transition">Projects</a>
+                <a href="./contact.html" aria-current="page" class="bg-green-700 text-white px-5 py-2 rounded-lg hover:bg-green-800 transition">Contact Me</a>
+            </div>
+
+        </div>
+    </nav>
+
+   
+    <section id="contact" class="bg-green-50 py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+
+            <div class="text-center mb-12">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-900">
+                    Contact <span class="text-green-700">Me</span>
+                </h1>
+
+                <div class="w-20 h-1 bg-green-700 mx-auto mt-4 rounded-full"></div>
+
+                <p class="text-gray-600 mt-4">
+                    Have a question or message? I'd love to hear from you.
+                </p>
+
+                <p class="text-gray-500 text-sm mt-2">
+                    Fill out the form below and I'll get back to you as soon as possible.
+                </p>
+            </div>
+
+           
+            <div class="max-w-2xl mx-auto bg-green-700 p-6 md:p-10 rounded-2xl shadow-lg">
+
+                <form
+                    action="https://formsubmit.co/ai5422055@gmail.com"
+                    method="POST"
+                    class="space-y-6"
+                >
+
+                    
+                    <input type="hidden" name="_subject" value="New Message From Ayomide's Portfolio">
+
+                    <input type="hidden" name="_captcha" value="true">
+
+                    <input type="hidden" name="_template" value="table">
+
+                    <input type="hidden" name="_next" value="https://craftedbyayomide.netlify.app/thank-you.html">
+
+                   
+                    <div>
+                        <label for="name" class="block text-white font-semibold mb-2">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            minlength="2"
+                            maxlength="80"
+                            autocomplete="name"
+                            required
+                            class="w-full bg-white text-gray-900 border border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-green-300 focus:ring-2 focus:ring-green-200"
+                        >
+                    </div>
+
+                  
+                    <div>
+                        <label for="email" class="block text-white font-semibold mb-2">
+                            Your Email
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                            class="w-full bg-white text-gray-900 border border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-green-300 focus:ring-2 focus:ring-green-200"
+                        >
+                    </div>
+
+                    
+                    <div>
+                        <label for="subject" class="block text-white font-semibold mb-2">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Enter message subject"
+                            minlength="3"
+                            maxlength="120"
+                            required
+                            class="w-full bg-white text-gray-900 border border-gray-300 rounded-lg px-4 py-3 outline-none focus:border-green-300 focus:ring-2 focus:ring-green-200"
+                        >
+                    </div>
+
+                  
+                    <div>
+                        <label for="message" class="block text-white font-semibold mb-2">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            minlength="10"
+                            maxlength="5000"
+                            placeholder="Write your message here..."
+                            required
+                            class="w-full bg-white text-gray-900 border border-gray-300 rounded-lg px-4 py-3 outline-none resize-y focus:border-green-300 focus:ring-2 focus:ring-green-200"
+                        ></textarea>
+                    </div>
+
+                    
+                    <button
+                        type="submit"
+                        class="w-full bg-white text-green-700 font-bold py-3 rounded-lg hover:bg-green-100 transition focus:outline-none focus:ring-4 focus:ring-green-300"
+                    >
+                        Send Message 
+                    </button>
+
+                    <p class="text-green-100 text-sm text-center">
+                        Your information will only be used to respond to your message.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+    </section>
+
+   
+    <footer class="bg-green-900 text-white py-8 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+            <div class="text-center md:text-left">
+                <h2 class="text-xl font-bold">Ayomide.</h2>
+                <p class="text-green-100 text-sm mt-2">
+                    Aspiring Civil Engineer | Web Development Enthusiast
+                </p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-5 text-sm">
+                <a href="./index.html" class="text-green-100 hover:text-white transition">Home</a>
+                <a href="./about.html" class="text-green-100 hover:text-white transition">About</a>
+                <a href="./projects.html" class="text-green-100 hover:text-white transition">Projects</a>
+                <a href="./contact.html" class="text-green-100 hover:text-white transition">Contact</a>
+            </div>
+
+            <p class="text-green-100 text-sm text-center">
+                &copy; 2026 Ayomide. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+</html>
